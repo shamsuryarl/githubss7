@@ -1,5 +1,0 @@
-<<<<<<< Updated upstream
-created test3.txt 
-=======
-test2.txt created
->>>>>>> Stashed changes
